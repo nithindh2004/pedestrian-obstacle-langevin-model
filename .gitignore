@@ -1,0 +1,6 @@
+*.asv
+*.m~
+slprj/
+.DS_Store
+python/figures_python/
+__pycache__/
