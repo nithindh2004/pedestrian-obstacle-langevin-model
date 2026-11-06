@@ -2,7 +2,7 @@
 
 A stochastic, physics-based model of a pedestrian crossing a platform diagonally while walking around a bench. It extends the two-timescale Langevin framework for pedestrian dynamics to a geometry that has no symmetry to exploit and no trajectory data to learn from.
 
-**Course:** CHE643 — Mesoscale and Continuum Simulations in Chemical Engineering, IIT Kanpur (2025–26 Summer Semester)
+**Course:** CHE643 — Mesoscale and Continuum Simulations in Chemical Engineering, IIT Kanpur 
 **Instructor:** Prof. Indranil Saha Dalal
 **Main reference:** C. A. S. Pouw, G. G. M. van der Vleuten, A. Corbetta and F. Toschi, *Data-driven physics-based modeling of pedestrian dynamics*, Phys. Rev. E **110**, 064102 (2024) — see [References & credits](#references--credits)
 
